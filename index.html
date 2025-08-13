@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSU Muhammadiyah Rogojampi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23ffffff' stroke='%2300b4d8' stroke-width='3'/%3E%3Cpath d='M30 50h40M50 30v40' stroke='%2300b4d8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" alt="RSU Logo" class="logo-img">
+                    <span class="logo-text">RSU Muhammadiyah Rogojampi</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Beranda</a></li>
+                    <li><a href="#layanan" class="nav-link">Layanan</a></li>
+                    <li><a href="#dokter" class="nav-link">Dokter</a></li>
+                    <li><a href="#jadwal" class="nav-link">Jadwal</a></li>
+                    <li><a href="#kontak" class="nav-link">Kontak</a></li>
+                    <li><a href="#admin" class="nav-link admin-btn">Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Pelayanan Kesehatan Terpercaya</h1>
+                <p class="hero-subtitle">RSU Muhammadiyah Rogojampi menyediakan layanan kesehatan berkualitas dengan teknologi modern dan tenaga medis profesional untuk kesembuhan Anda.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('layanan')">
+                        <i class="fas fa-hospital"></i>
+                        Layanan Kami
+                    </button>
+                    <button class="btn btn-outline" onclick="scrollToSection('kontak')">
+                        <i class="fas fa-phone"></i>
+                        Hubungi Kami
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <i class="fas fa-heart-pulse"></i>
+                    <h3>Layanan 24/7</h3>
+                    <p>Siap melayani Anda kapan saja</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Dokter Spesialis</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Tempat Tidur</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Pasien Dilayani</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">20+</div>
+                <div class="stat-label">Tahun Pengalaman</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Unggulan</h2>
+                <p>Berbagai layanan kesehatan terbaik untuk kebutuhan Anda</p>
+            </div>
+            <div class="services-grid" id="servicesGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="dokter" class="doctors">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tim Dokter Kami</h2>
+                <p>Dokter berpengalaman dan profesional siap melayani Anda</p>
+            </div>
+            <div class="doctors-grid" id="doctorsGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="jadwal" class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2>Jadwal Praktek Dokter</h2>
+                <p>Lihat jadwal praktek dokter untuk konsultasi Anda</p>
+            </div>
+            <div class="schedule-filter">
+                <button class="filter-btn active" data-day="all">Semua Hari</button>
+                <button class="filter-btn" data-day="senin">Senin</button>
+                <button class="filter-btn" data-day="selasa">Selasa</button>
+                <button class="filter-btn" data-day="rabu">Rabu</button>
+                <button class="filter-btn" data-day="kamis">Kamis</button>
+                <button class="filter-btn" data-day="jumat">Jumat</button>
+                <button class="filter-btn" data-day="sabtu">Sabtu</button>
+            </div>
+            <div class="schedule-grid" id="scheduleGrid">
+            </div>
+        </div>
+    </section>
+    <section id="kontak" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Kami siap membantu kebutuhan kesehatan Anda</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Alamat</h3>
+                            <p>Jalan Diponegoro No.20<br>Dusun Sidomulyo, Gitik<br>Kec. Rogojampi, Kabupaten Banyuwangi<br>Jawa Timur 68462</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Telepon</h3>
+                            <p>(0333) 631149</p>
+                            <p>Emergency: (0333) 631149</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@rsumrogojampi.com</p>
+                            <p>emergency@rsumrogojampi.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Jam Operasional</h3>
+                            <p>Buka 24 Jam Setiap Hari</p>
+                            <p>Layanan IGD & Emergency: 24/7</p>
+                            <p>Provinsi: Jawa Timur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Nomor Telepon" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">Pilih Topik</option>
+                                <option value="konsultasi">Konsultasi Medis</option>
+                                <option value="janji">Buat Janji Temu</option>
+                                <option value="informasi">Informasi Layanan</option>
+                                <option value="keluhan">Keluhan</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Panel Admin</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="admin-tabs">
+                    <button class="tab-btn active" data-tab="layanan">Kelola Layanan</button>
+                    <button class="tab-btn" data-tab="dokter">Kelola Dokter</button>
+                    <button class="tab-btn" data-tab="jadwal">Kelola Jadwal</button>
+                    <button class="tab-btn" data-tab="pesan">Pesan Masuk</button>
+                </div>
+                
+                <div class="tab-content active" id="layananTab">
+                    <div class="admin-section-header">
+                        <h3>Kelola Layanan</h3>
+                        <button class="btn btn-primary" onclick="showAddServiceForm()">Tambah Layanan</button>
+                    </div>
+                    <div class="admin-grid" id="adminServicesGrid"></div>
+                </div>
+                
+                <div class="tab-content" id="dokterTab">
+                    <div class="admin-section-header">
+                        <h3>Kelola Dokter</h3>
+                        <button class="btn btn-primary" onclick="showAddDoctorForm()">Tambah Dokter</button>
+                    </div>
+                    <div class="admin-grid" id="adminDoctorsGrid"></div>
+                </div>
+                
+                <div class="tab-content" id="jadwalTab">
+                    <div class="admin-section-header">
+                        <h3>Kelola Jadwal</h3>
+                        <button class="btn btn-primary" onclick="showAddScheduleForm()">Tambah Jadwal</button>
+                    </div>
+                    <div class="admin-grid" id="adminScheduleGrid"></div>
+                </div>
+                
+                <div class="tab-content" id="pesanTab">
+                    <div class="admin-section-header">
+                        <h3>Pesan Masuk</h3>
+                    </div>
+                    <div class="admin-grid" id="adminMessagesGrid"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="formModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="formModalTitle">Tambah Item</h2>
+                <span class="close" onclick="closeFormModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="formContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23ffffff' stroke='%2300b4d8' stroke-width='3'/%3E%3Cpath d='M30 50h40M50 30v40' stroke='%2300b4d8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" alt="RSU Logo">
+                        <span>RSU Muhammadiyah Rogojampi</span>
+                    </div>
+                    <p>Memberikan pelayanan kesehatan terbaik dengan teknologi modern dan tenaga medis profesional.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Layanan Cepat</h3>
+                    <ul>
+                        <li><a href="#layanan">IGD 24 Jam</a></li>
+                        <li><a href="#layanan">Rawat Jalan</a></li>
+                        <li><a href="#layanan">Rawat Inap</a></li>
+                        <li><a href="#layanan">Medical Check Up</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Spesialisasi</h3>
+                    <ul>
+                        <li><a href="#dokter">Jantung</a></li>
+                        <li><a href="#dokter">Paru</a></li>
+                        <li><a href="#dokter">Bedah</a></li>
+                        <li><a href="#dokter">Kandungan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak Emergency</h3>
+                    <div class="contact-emergency">
+                        <div class="emergency-item">
+                            <i class="fas fa-phone"></i>
+                            <span>(0333) 631149</span>
+                        </div>
+                        <div class="emergency-item">
+                            <i class="fas fa-ambulance"></i>
+                            <span>Ambulans 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RSU Muhammadiyah Rogojampi. Copyright by AlandPutraY 2025 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

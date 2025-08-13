@@ -1,0 +1,103 @@
+{
+  "name": "rsu-muhammadiyah-rogojampi-website",
+  "version": "1.0.0",
+  "description": "Website resmi RSU Muhammadiyah Rogojampi dengan desain modern dan database lokal",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "dev": "live-server --port=3000 --open=/index.html",
+    "build": "echo 'No build process needed for static HTML/CSS/JS'",
+    "deploy": "echo 'Deploy files to your web hosting service'"
+  },
+  "keywords": [
+    "hospital",
+    "healthcare",
+    "medical",
+    "website",
+    "muhammadiyah",
+    "rogojampi",
+    "responsive",
+    "modern-design",
+    "local-database"
+  ],
+  "author": {
+    "name": "AlandPutraY",
+    "email": "alandputray@example.com",
+    "url": "https://github.com/alandputray"
+  },
+  "license": "All Rights Reserved",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alandputray/rsu-muhammadiyah-rogojampi"
+  },
+  "bugs": {
+    "url": "https://github.com/alandputray/rsu-muhammadiyah-rogojampi/issues"
+  },
+  "homepage": "https://alandputray.github.io/rsu-muhammadiyah-rogojampi",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie <= 11"
+  ],
+  "copyright": "Copyright © 2025 by AlandPutraY. All rights reserved.",
+  "website_info": {
+    "hospital_name": "RSU Muhammadiyah Rogojampi",
+    "location": "Rogojampi, Banyuwangi, Jawa Timur",
+    "features": [
+      "Modern responsive design",
+      "Local JavaScript database",
+      "Admin panel for content management",
+      "Contact form with message storage",
+      "Doctor scheduling system",
+      "Service management",
+      "Mobile-friendly interface",
+      "SEO optimized"
+    ],
+    "technologies": [
+      "HTML5",
+      "CSS3 with modern features",
+      "Vanilla JavaScript ES6+",
+      "Font Awesome icons",
+      "Google Fonts (Poppins)",
+      "Responsive design",
+      "Glassmorphism effects",
+      "Smooth animations"
+    ],
+    "database_features": [
+      "CRUD operations for all entities",
+      "Real-time data updates",
+      "Local storage simulation",
+      "No server required",
+      "Easy data management"
+    ]
+  },
+  "installation": {
+    "step1": "Download all files to a local folder",
+    "step2": "Open index.html in a web browser",
+    "step3": "Website is ready to use!",
+    "optional": "Use 'npm install && npm start' for development server"
+  },
+  "file_structure": {
+    "index.html": "Main HTML file with complete website structure",
+    "styles.css": "Complete CSS with modern styling and responsive design",
+    "script.js": "JavaScript with local database and all functionality",
+    "README.md": "Comprehensive documentation",
+    "package.json": "Project information and dependencies",
+    ".gitignore": "Git ignore file for version control"
+  },
+  "contact_info": {
+    "hospital_phone": "(0333) 631149",
+    "emergency": "(0333) 631149",
+    "email": "info@rsumrogojampi.com",
+    "address": "Jalan Diponegoro No.20, Dusun Sidomulyo, Gitik, Kec. Rogojampi, Kabupaten Banyuwangi, Jawa Timur 68462",
+    "province": "East Java",
+    "hours": "Open 24 hours"
+  }
+}
