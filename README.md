@@ -1,6 +1,9 @@
 # Website RSU Muhammadiyah Rogojampi
 
-Website resmi RSU Muhammadiyah Rogojampi dengan desain modern dan database lokal yang lengkap.
+Website uji coba WEB-STACK RSU Muhammadiyah Rogojampi dengan desain modern dan database lokal yang lengkap.
+
+<img width="1366" height="685" alt="image" src="https://github.com/user-attachments/assets/efaf8d71-47b0-4f6d-ad55-cac069d1eb40" />
+
 
 ## 🏥 Fitur Website
 
@@ -291,5 +294,6 @@ Website sudah dioptimasi untuk SEO dengan:
 ---
 
 **Terima kasih telah menggunakan Website RSU Muhammadiyah Rogojampi!**
+
 
 *Dibuat dengan ❤️ oleh AlandPutraY untuk pelayanan kesehatan yang lebih baik.*
